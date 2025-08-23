@@ -1,0 +1,15 @@
+#0b0a10 (dark background)
+
+#948cff (purple heading)
+
+#6a65ff (purple button)
+
+#ffffff (white text)
+
+#c79ae4 (light purple border)
+
+#b180e0 (light purple accent)
+
+Poppins (for headings — bold, rounded, and modern)
+
+Inter (for body text — clean, highly readable)
